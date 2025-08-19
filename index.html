@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsung Inspired Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'SamsungOne', Arial, sans-serif;
+            background: #fff;
+            color: #222;
+        }
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        nav {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 15px 0;
+        }
+        nav a {
+            color: #222;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #0074e9;
+        }
+        .hero {
+            background: linear-gradient(90deg, #000 60%, #0074e9 100%);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+        }
+        .cta-btn {
+            background: #fff;
+            color: #0074e9;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+        .cta-btn:hover {
+            background: #0074e9;
+            color: #fff;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px 20px;
+        }
+        .product-card {
+            background: #f7f7f7;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            width: 300px;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+        .product-card h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        .product-card p {
+            font-size: 1rem;
+            color: #555;
+        }
+        footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+            font-size: 1rem;
+        }
+        @media (max-width: 700px) {
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">SAMSUNG</div>
+    </header>
+    <nav>
+        <a href="#">Mobile</a>
+        <a href="#">TV & Audio</a>
+        <a href="#">Appliances</a>
+        <a href="#">Computing</a>
+        <a href="#">Support</a>
+    </nav>
+    <section class="hero">
+        <h1>Discover the Next Generation</h1>
+        <p>Experience innovation with Samsung's latest devices and smart solutions.</p>
+        <button class="cta-btn">Shop Now</button>
+    </section>
+    <section class="products">
+        <div class="product-card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/galaxy-s24/gallery/levant-galaxy-s24-sm-s921bzkgmea-thumb-538684967?$160_160_PNG$" alt="Galaxy S24">
+            <h2>Galaxy S24</h2>
+            <p>Powerful performance meets stunning design. The future of mobile is here.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/ua65cu7000uxzn/gallery/levant-uhd-cu7000-ua65cu7000uxzn-thumb-538684967?$160_160_PNG$" alt="Samsung TV">
+            <h2>Crystal UHD TV</h2>
+            <p>Immersive viewing with vibrant colors and smart features.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/levant/ww90t504dax1/gallery/levant-washer-ww90t504dax1-thumb-538684967?$160_160_PNG$" alt="Washing Machine">
+            <h2>Smart Washing Machine</h2>
+            <p>Efficient cleaning with AI-powered technology for your home.</p>
+        </div>
+    </section>
+    <footer>
+        &copy; 2025 Samsung Electronics. All rights
